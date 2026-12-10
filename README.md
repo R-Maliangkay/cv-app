@@ -2,7 +2,7 @@
 
 My CV as a bilingual (Dutch / English) web app, built as a learning project: **React** frontend, **Python FastAPI** API and **MongoDB** database, running together on one **AWS EC2** server (Ubuntu).
 
-Live: http://3.64.179.74 (the address can change, because the server has no fixed IP yet)
+Live: https://maliangkay.nl/
 
 Built with the help of AI. I set up and run the server myself.
 
