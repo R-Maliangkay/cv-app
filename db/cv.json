@@ -1,0 +1,362 @@
+{
+  "nl": {
+    "profiel": {
+      "naam": "Rick Maliangkay",
+      "titel": "Operator, op weg naar IT",
+      "samenvatting": "Operator in de procesindustrie sinds 2018, nu op een tankterminal, met een sterke drive om de stap naar IT te maken. Ik bouw graag dingen en zoek problemen zelf uit, en ik leer door te oefenen met eigen projecten, zoals een eigen Ubuntu-thuisserver en een Python-applicatie. Collega's inwerken en instrueren doe ik graag, en ik leer snel bij.",
+      "github": "https://github.com/R-Maliangkay",
+      "procesindustrie_sinds": "2018"
+    },
+    "ervaring": [
+      {
+        "functie": "Operator",
+        "bedrijf": "Chane Geulhaven",
+        "periode": "2024 - heden",
+        "taken": [
+          "Operationeel verantwoordelijk op een tankopslag- en overslagterminal"
+        ]
+      },
+      {
+        "functie": "Operator",
+        "bedrijf": "Shell Pernis",
+        "periode": "2023 - 2024",
+        "taken": [
+          "Hield een raffinageproces veilig en op kwaliteit in stand op een petrochemische plant (brandstofcomponent voor benzine en luchtvaart)"
+        ]
+      },
+      {
+        "functie": "Operator",
+        "bedrijf": "BP Europoort",
+        "periode": "2021 - 2023",
+        "taken": [
+          "Laadde en loste in teamverband ruwe olie- en brandstoftankers, veilig en milieubewust"
+        ]
+      },
+      {
+        "functie": "Operator",
+        "bedrijf": "Koole Pernis",
+        "periode": "2018 - 2021",
+        "taken": [
+          "Laadde vrachtwagens en bewaakte, onderhield en sloeg palm- en kokosolie op voor de voedingsindustrie, met nadruk op voedselveiligheid en kwaliteit"
+        ]
+      },
+      {
+        "functie": "Safety Watch",
+        "bedrijf": "G4S Security",
+        "periode": "2016 - 2018",
+        "taken": [
+          "Bewaakte de veiligheid tijdens onderhoudswerkzaamheden in een petrochemische plant"
+        ]
+      }
+    ],
+    "opleiding": {
+      "diplomas": [
+        {
+          "naam": "Operator B, MBO niveau 3",
+          "instelling": "Techniek College Rotterdam",
+          "plaats": "Rotterdam",
+          "periode": "2018 - 2019"
+        },
+        {
+          "naam": "VMBO",
+          "instelling": "Grafisch Lyceum",
+          "plaats": "Rotterdam",
+          "periode": "2006 - 2010"
+        }
+      ],
+      "certificaten": [
+        {
+          "naam": "Learn Python 3",
+          "uitgever": "Codecademy",
+          "datum": "juli 2025"
+        },
+        {
+          "naam": "Learn the Command Line",
+          "uitgever": "Codecademy",
+          "datum": "april 2025"
+        },
+        {
+          "naam": "Introduction to Cybersecurity",
+          "uitgever": "Codecademy",
+          "datum": "juli 2025"
+        },
+        {
+          "naam": "Introduction to Ethical Hacking",
+          "uitgever": "Codecademy",
+          "datum": "augustus 2025"
+        },
+        {
+          "naam": "Learn Prompt Engineering",
+          "uitgever": "Codecademy",
+          "datum": "juli 2025"
+        },
+        {
+          "naam": "Learn HTML",
+          "uitgever": "Codecademy",
+          "datum": "april 2026"
+        },
+        {
+          "naam": "Learn CSS",
+          "uitgever": "Codecademy",
+          "datum": "april 2026"
+        },
+        {
+          "naam": "VCA VOL",
+          "uitgever": "TCC",
+          "datum": "2022"
+        }
+      ]
+    },
+    "vaardigheden": {
+      "it": [
+        "Windows",
+        "macOS",
+        "Microsoft 365",
+        "Storingsanalyse aan procesapparatuur",
+        "Ubuntu thuisserver zelf geïnstalleerd",
+        "Python 3",
+        "Command line",
+        "Git",
+        "Cybersecurity en ethical hacking (basis)",
+        "HTML en CSS"
+      ],
+      "talen": [
+        {
+          "taal": "Nederlands",
+          "niveau": "moedertaal"
+        },
+        {
+          "taal": "Engels",
+          "niveau": "gevorderd"
+        }
+      ]
+    },
+    "projecten": [
+      {
+        "naam": "MIDI Sampler",
+        "technieken": [
+          "Python",
+          "PyQt5",
+          "Git",
+          "PyInstaller"
+        ],
+        "link": "https://github.com/R-Maliangkay/MIDI_SAMPLER",
+        "beschrijving": "Zelfstandig ontwikkelde audiosampler: 64 sample slots, MIDI-koppeling, audio-opname, ADSR envelope en 3-band EQ. Engine en interface zijn los van elkaar opgebouwd, met Git-versiebeheer en verpakt als Windows-programma met PyInstaller. De documentatie benoemt ook wat nog niet werkt."
+      },
+      {
+        "naam": "Agentic App Factory",
+        "technieken": [
+          "AI-agents",
+          "Ubuntu"
+        ],
+        "link": null,
+        "beschrijving": "Een systeem op mijn eigen thuisserver waarin AI-agents softwareideeën analyseren, plannen, ontwerpen en bouwen. Het werkt en is gebouwd met hulp van AI."
+      },
+      {
+        "naam": "Tafeltrainer",
+        "technieken": [
+          "Python",
+          "FastAPI",
+          "SQLite",
+          "JavaScript",
+          "pytest",
+          "Tailscale"
+        ],
+        "link": null,
+        "beschrijving": "Een oefenapp voor thuisgebruik op mijn eigen server, met live oefeningen van tafels tot dictee en huishoudelijke opdrachten. Ouders kunnen opdrachten goed- of afkeuren en krijgen meldingen. De app staat online op de thuisserver en is gebouwd met hulp van AI."
+      },
+      {
+        "naam": "CV-webapp",
+        "technieken": [
+          "React",
+          "FastAPI",
+          "MongoDB",
+          "AWS EC2",
+          "Ubuntu"
+        ],
+        "link": "https://github.com/R-Maliangkay/cv-app",
+        "beschrijving": "Dit CV als webapp: een React-frontend, een Python-API (FastAPI) en een MongoDB-database, samen op één AWS EC2-server met Ubuntu. De site is tweetalig, draait als systemd-service en de server heb ik zelf ingericht. De database is alleen intern bereikbaar. Gebouwd met hulp van AI."
+      }
+    ]
+  },
+  "en": {
+    "profiel": {
+      "naam": "Rick Maliangkay",
+      "titel": "Operator, moving into IT",
+      "samenvatting": "Process industry operator since 2018, currently at a tank terminal, with a strong drive to move into IT. I like building things and working out problems myself, and I learn by practising with my own projects, such as my own Ubuntu home server and a Python application. I enjoy training and instructing colleagues, and I learn quickly.",
+      "github": "https://github.com/R-Maliangkay",
+      "procesindustrie_sinds": "2018"
+    },
+    "ervaring": [
+      {
+        "functie": "Operator",
+        "bedrijf": "Chane Geulhaven",
+        "periode": "2024 - present",
+        "taken": [
+          "Operationally responsible at a tank storage and transhipment terminal"
+        ]
+      },
+      {
+        "functie": "Operator",
+        "bedrijf": "Shell Pernis",
+        "periode": "2023 - 2024",
+        "taken": [
+          "Kept a refining process safe and on quality at a petrochemical plant (component for fuel and aviation fuel)"
+        ]
+      },
+      {
+        "functie": "Operator",
+        "bedrijf": "BP Europoort",
+        "periode": "2021 - 2023",
+        "taken": [
+          "Loaded and unloaded crude oil and fuel tankers as part of a team, safely and with care for the environment"
+        ]
+      },
+      {
+        "functie": "Operator",
+        "bedrijf": "Koole Pernis",
+        "periode": "2018 - 2021",
+        "taken": [
+          "Loaded trucks and monitored, maintained and stored palm and coconut oil for the food industry, with a focus on food safety and quality"
+        ]
+      },
+      {
+        "functie": "Safety Watch",
+        "bedrijf": "G4S Security",
+        "periode": "2016 - 2018",
+        "taken": [
+          "Monitored safety during maintenance work at a petrochemical plant"
+        ]
+      }
+    ],
+    "opleiding": {
+      "diplomas": [
+        {
+          "naam": "Operator B, MBO level 3",
+          "instelling": "Techniek College Rotterdam",
+          "plaats": "Rotterdam",
+          "periode": "2018 - 2019"
+        },
+        {
+          "naam": "VMBO (Dutch pre-vocational secondary education)",
+          "instelling": "Grafisch Lyceum",
+          "plaats": "Rotterdam",
+          "periode": "2006 - 2010"
+        }
+      ],
+      "certificaten": [
+        {
+          "naam": "Learn Python 3",
+          "uitgever": "Codecademy",
+          "datum": "July 2025"
+        },
+        {
+          "naam": "Learn the Command Line",
+          "uitgever": "Codecademy",
+          "datum": "April 2025"
+        },
+        {
+          "naam": "Introduction to Cybersecurity",
+          "uitgever": "Codecademy",
+          "datum": "July 2025"
+        },
+        {
+          "naam": "Introduction to Ethical Hacking",
+          "uitgever": "Codecademy",
+          "datum": "August 2025"
+        },
+        {
+          "naam": "Learn Prompt Engineering",
+          "uitgever": "Codecademy",
+          "datum": "July 2025"
+        },
+        {
+          "naam": "Learn HTML",
+          "uitgever": "Codecademy",
+          "datum": "April 2026"
+        },
+        {
+          "naam": "Learn CSS",
+          "uitgever": "Codecademy",
+          "datum": "April 2026"
+        },
+        {
+          "naam": "VCA VOL",
+          "uitgever": "TCC",
+          "datum": "2022"
+        }
+      ]
+    },
+    "vaardigheden": {
+      "it": [
+        "Windows",
+        "macOS",
+        "Microsoft 365",
+        "Fault analysis on process equipment",
+        "Set up own Ubuntu home server",
+        "Python 3",
+        "Command line",
+        "Git",
+        "Cybersecurity and ethical hacking (basics)",
+        "HTML and CSS"
+      ],
+      "talen": [
+        {
+          "taal": "Dutch",
+          "niveau": "native"
+        },
+        {
+          "taal": "English",
+          "niveau": "advanced"
+        }
+      ]
+    },
+    "projecten": [
+      {
+        "naam": "MIDI Sampler",
+        "technieken": [
+          "Python",
+          "PyQt5",
+          "Git",
+          "PyInstaller"
+        ],
+        "link": "https://github.com/R-Maliangkay/MIDI_SAMPLER",
+        "beschrijving": "Audio sampler I developed on my own: 64 sample slots, MIDI mapping, audio recording, ADSR envelope and 3-band EQ. Engine and interface are built separately, with Git version control, and packaged as a Windows program with PyInstaller. The documentation also states what does not work yet."
+      },
+      {
+        "naam": "Agentic App Factory",
+        "technieken": [
+          "AI agents",
+          "Ubuntu"
+        ],
+        "link": null,
+        "beschrijving": "A system on my own home server in which AI agents analyse, plan, design and build software ideas. It works and was built with the help of AI."
+      },
+      {
+        "naam": "Tafeltrainer (times table trainer)",
+        "technieken": [
+          "Python",
+          "FastAPI",
+          "SQLite",
+          "JavaScript",
+          "pytest",
+          "Tailscale"
+        ],
+        "link": null,
+        "beschrijving": "A practice app for home use on my own server, with live exercises from times tables to dictation and household tasks. Parents can approve or reject tasks and receive notifications. The app is online on the home server and was built with the help of AI."
+      },
+      {
+        "naam": "CV web app",
+        "technieken": [
+          "React",
+          "FastAPI",
+          "MongoDB",
+          "AWS EC2",
+          "Ubuntu"
+        ],
+        "link": "https://github.com/R-Maliangkay/cv-app",
+        "beschrijving": "This CV as a web app: a React frontend, a Python API (FastAPI) and a MongoDB database, together on one AWS EC2 server running Ubuntu. The site is bilingual, runs as a systemd service and I set up the server myself. The database is only reachable from the server itself. Built with the help of AI."
+      }
+    ]
+  }
+}
