@@ -1,0 +1,9 @@
+# Generated or machine-specific folders, never committed
+.venv/
+__pycache__/
+node_modules/
+dist/
+
+# Private notes and working agreements, never committed or uploaded
+MIJN-NOTITIES.txt
+CLAUDE.md
