@@ -69,15 +69,16 @@ To serve the built site from FastAPI, run `npm run build` in `frontend` and rest
 1. Build the frontend locally: `npm run build`.
 2. Copy `backend`, `db`, `server` and `frontend/dist` to the server (not `.venv` or `node_modules`).
 3. On the server: create a virtual environment, `pip install -r requirements.txt`, run `db/seed.py`.
-4. Install `server/cv-app.service` in `/etc/systemd/system/` and start it. It runs uvicorn on port 80.
+4. Install `server/cv-app.service` in `/etc/systemd/system/` and start it. It runs uvicorn on `127.0.0.1:8000`, so it is not reachable from outside.
+5. Install Caddy, copy `server/Caddyfile` to `/etc/caddy/Caddyfile` and restart Caddy. Caddy listens on ports 80 and 443, gets a free Let's Encrypt certificate by itself, redirects http to https and passes requests on to the API.
 
-MongoDB listens on `127.0.0.1` only, and its port is closed in the AWS security group.
+MongoDB listens on `127.0.0.1` only, and its port is closed in the AWS security group. Only ports 80 and 443 are open to everyone; SSH (22) is limited to one IP address.
 
 ## Notes
 
 - The code is meant to be readable: plain, step-by-step Python and React, with short comments.
 - The CV text in `db/cv.json` and the PDFs are personal and are not meant for reuse.
-- Not done yet: HTTPS with a domain name, and a fixed IP address.
+- The server has a fixed (Elastic) IP address, and the domain points to it with a DNS A record.
 
 ## License
 
