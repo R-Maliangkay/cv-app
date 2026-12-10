@@ -1,0 +1,15 @@
+[Unit]
+Description=CV web app (FastAPI)
+After=network.target mongod.service
+Wants=mongod.service
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/cv-app/backend
+ExecStart=/home/ubuntu/cv-app/backend/.venv/bin/uvicorn main:app --host 0.0.0.0 --port 80
+Restart=on-failure
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target
