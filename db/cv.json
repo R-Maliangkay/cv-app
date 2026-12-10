@@ -3,7 +3,7 @@
     "profiel": {
       "naam": "Rick Maliangkay",
       "titel": "Operator, op weg naar IT",
-      "samenvatting": "Operator in de procesindustrie sinds 2018, nu op een tankterminal, met een sterke drive om de stap naar IT te maken. Ik bouw graag dingen en zoek problemen zelf uit, en ik leer door te oefenen met eigen projecten, zoals een eigen Ubuntu-thuisserver en een Python-applicatie. Collega's inwerken en instrueren doe ik graag, en ik leer snel bij.",
+      "samenvatting": "Sinds 2018 operator in veiligheidskritische tank- en raffinageomgevingen, nu op weg naar een rol in IT. Precisie, werken volgens procedures en rust onder druk zijn voor mij dagelijkse praktijk. Naast mijn werk bouw ik, met AI-ondersteuning, werkende software en beheer ik mijn eigen Linux-server: een Python/FastAPI-applicatie met geautomatiseerde tests, beveiligde toegang op afstand en dagelijkse back-ups met monitoring. Storingen analyseer ik tot de oorzaak, technische zaken leg ik helder uit en collega's werk ik graag in.",
       "github": "https://github.com/R-Maliangkay",
       "procesindustrie_sinds": "2018"
     },
@@ -118,7 +118,12 @@
         "Command line",
         "Git",
         "Cybersecurity en ethical hacking (basis)",
-        "HTML en CSS"
+        "HTML en CSS",
+        "Serverbeveiliging (SSH-sleutels, firewall, Tailscale)",
+        "Back-ups en monitoring",
+        "Geautomatiseerd testen (pytest)",
+        "SQLite",
+        "AI-ondersteund ontwikkelen (Claude Code)"
       ],
       "talen": [
         {
@@ -174,7 +179,7 @@
     "profiel": {
       "naam": "Rick Maliangkay",
       "titel": "Operator, moving into IT",
-      "samenvatting": "Process industry operator since 2018, currently at a tank terminal, with a strong drive to move into IT. I like building things and working out problems myself, and I learn by practising with my own projects, such as my own Ubuntu home server and a Python application. I enjoy training and instructing colleagues, and I learn quickly.",
+      "samenvatting": "Operator in safety-critical tank and refinery environments since 2018, now moving into IT. Precision, working to procedures and staying calm under pressure are part of my daily work. Alongside my job I build working software with AI assistance and run my own Linux server: a Python/FastAPI application with automated tests, secured remote access, and daily backups with monitoring. I trace faults back to their root cause, explain technical matters clearly and enjoy training colleagues.",
       "github": "https://github.com/R-Maliangkay",
       "procesindustrie_sinds": "2018"
     },
@@ -289,7 +294,12 @@
         "Command line",
         "Git",
         "Cybersecurity and ethical hacking (basics)",
-        "HTML and CSS"
+        "HTML and CSS",
+        "Server security (SSH keys, firewall, Tailscale)",
+        "Backups and monitoring",
+        "Automated testing (pytest)",
+        "SQLite",
+        "AI-assisted development (Claude Code)"
       ],
       "talen": [
         {
