@@ -86,7 +86,7 @@ export default function App() {
         // Storing the data makes React draw the page again, now with the CV.
         setCv(data);
       } catch (err) {
-        console.log("Error: could not load the CV:", err.message);
+        console.error("Error: could not load the CV:", err.message);
         setError(err.message);
       }
     }
